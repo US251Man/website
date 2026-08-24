@@ -174,11 +174,22 @@ body {
 
 .sidenav .closebtn {
   position: absolute;
+  top: 0;
+  left: 0;
+  color: red;
+  margin-left: -40px;
+  cursor: pointer;
+  /* z-index: 1; */
+ 
+}
+.sidenav .closeBtn {
+  position: absolute;
   color: red;
   top: 10px;
   right: 25px;
   font-size: 20px;
   margin-left: 10px;
+  cursor: pointer;
 }
 .sidenav #sideResult {
   padding: 20px;

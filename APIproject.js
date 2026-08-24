@@ -126,7 +126,7 @@ function cartCard() {
 
     let cartItemHTML = `
       <div style="display: flex; align-items: center; margin-bottom: 15px; border-bottom: 1px solid #aaa; padding-bottom: 10px;">
-        <img src="${itemImageSrc}" style="width: 50px; height: 50px; object-fit: contain; margin-right: 15px;">
+        <img src="${itemImageSrc}" style="width: 50px; height: 50px; object-fit: contain; margin-right: 10px;">
         
         <div style="flex-grow: 1;">
           <h4 style="margin: 0; font-size: 16px;">${newItem.title}</h4>
@@ -135,11 +135,11 @@ function cartCard() {
         </div>
 
         <div style="display:flex; font-size:15px; gap:8px; align-items: center;">
-          <button onclick="changeQuantity(${i}, -1)" style="cursor:pointer; padding: 2px 8px;">-</button>
+          <button onclick="changeQuantity(${i}, -1)" style="cursor:pointer; padding: 2px 6px;"><i class="fa-solid fa-minus"></i></button>
           <span>${newItem.quantity}</span>
-          <button onclick="changeQuantity(${i}, 1)" style="cursor:pointer; padding: 2px 8px;">+</button>
+          <button onclick="changeQuantity(${i}, 1)" style="cursor:pointer; padding: 2px 8px;"><i class="fa-solid fa-plus"></i></button>
           
-          <button onclick="removeCartItem(${i})" style="cursor:pointer; border:none; background:transparent; margin-left: 5px; color: red;">
+          <button onclick="removeCartItem(${i})" style="cursor:pointer; border:none; background:transparent;font-size:20px; margin-left: 7px; color: red;">
             <i class="fa-solid fa-trash"></i>
           </button>
         </div>
@@ -303,7 +303,11 @@ function showSideBar() {
   } else {
     show.style.width = "400px";
   }
+
+  // let x = document.getElementById("closeBtn");
+
 }
+
 
 fetchData();
 updateBadge();
