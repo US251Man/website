@@ -137,7 +137,7 @@ function cartCard() {
         <div style="display:flex; font-size:15px; gap:8px; align-items: center;">
           <button onclick="changeQuantity(${i}, -1)" style="cursor:pointer; padding: 2px 6px;"><i class="fa-solid fa-minus"></i></button>
           <span>${newItem.quantity}</span>
-          <button onclick="changeQuantity(${i}, 1)" style="cursor:pointer; padding: 2px 8px;"><i class="fa-solid fa-plus"></i></button>
+          <button onclick="changeQuantity(${i}, 1)" style="cursor:pointer; padding: 2px 6px;"><i class="fa-solid fa-plus"></i></button>
           
           <button onclick="removeCartItem(${i})" style="cursor:pointer; border:none; background:transparent;font-size:20px; margin-left: 7px; color: red;">
             <i class="fa-solid fa-trash"></i>

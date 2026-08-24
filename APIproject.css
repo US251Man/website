@@ -491,8 +491,7 @@ body {
   }
 
   .search-wrapper {
-    width: 50%;
-    margin-left: 0;
+    display: flex;
   }
 
   .search-wrapper input {
