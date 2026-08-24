@@ -126,7 +126,7 @@ function cartCard() {
 
     let cartItemHTML = `
       <div style="display: flex; align-items: center; margin-bottom: 15px; border-bottom: 1px solid #aaa; padding-bottom: 10px;">
-        <img src="${itemImageSrc}" style="width: 50px; height: 50px; object-fit: contain; margin-right: 10px;">
+        <img src="${itemImageSrc}" style="width: 50px; height: 50px; object-fit: contain; margin-right: 2px;">
         
         <div style="flex-grow: 1;">
           <h4 style="margin: 0; font-size: 16px;">${newItem.title}</h4>
@@ -305,9 +305,7 @@ function showSideBar() {
   }
 
   // let x = document.getElementById("closeBtn");
-
 }
-
 
 fetchData();
 updateBadge();
