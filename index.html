@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://googleapis.com/css2?family=Sen:wght@400..800&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="APIproject.css" />
+    <link rel="icon" type="image/x-icon" href="ms-removebg-preview.png" />
+    <title>MyteStore</title>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img src="ms-removebg-preview.png" alt="MyteStore Logo" />
+        <span>MyteStore</span>
+      </div>
+      <div class="logs">
+        <div id="logs">
+          <a href="#" onclick="navActive(this)"
+            ><i class="fa-solid fa-house"></i>Home</a
+          >
+          <a href="#favouriteSection" onclick="navActive(this)"
+            ><i class="fa-solid fa-bookmark"></i>Favourite</a
+          >
+          <a href="#"
+            ><i class="fa-solid fa-user" onclick="navActive(this)"></i
+            >Account</a
+          >
+        </div>
+
+        <div class="search-wrapper">
+          <input type="text" placeholder="Search product..." />
+          <button class="navSearch">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+        <div class="carthub">
+          <a href="#" id="cart" onclick="showSideBar()"
+            ><i class="fa-solid fa-cart-shopping"></i
+          ></a>
+          <div id="badge" class="badge">0</div>
+        </div>
+
+        <button id="bars">
+          <i class="fa-solid fa-bars" onclick="reveal()"></i>
+        </button>
+      </div>
+    </header>
+    <div class="boardSection">
+      <div class="textdiv">
+        <h3>#Big Fashion Sale</h3>
+        <h1>
+          Limited Time Offer!<br />
+          Up To 50% OFF!
+        </h1>
+        <h3>Redefine Your Everyday style</h3>
+      </div>
+
+      <img src="noneed.png" />
+    </div>
+
+    <div id="mySidenav" class="sidenav">
+      <div id="sideResult"></div>
+      <div id="sideResults"></div>
+    </div>
+    <main class="container" id="userCard"></main>
+
+    <section style="color: red" id="favouriteSection">
+      <h2
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          text-align: center;
+        "
+      >
+        <i class="fa-solid fa-heart" style="color: red; text-align: center"></i>
+        My Favorites List
+      </h2>
+      <div id="mylist"></div>
+    </section>
+    <script src="APIproject.js"></script>
+  </body>
+</html>
