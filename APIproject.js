@@ -1,6 +1,6 @@
 async function fetchData() {
   try {
-    const response = await fetch("https://dummyjson.com");
+    const response = await fetch("https://dummyjson.com/products");
     if (response.ok === false) {
       console.log("Something went wrong with the fetch!");
       return;
